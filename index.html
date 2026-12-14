@@ -139,7 +139,7 @@
 
         <!-- Filter Buttons -->
         <div class="flex flex-wrap items-center gap-1.5 p-1 rounded-lg bg-zinc-950 border border-zinc-900 text-xs">
-          <button class="filter-btn px-3 py-1.5 rounded-md bg-white text-black font-semibold transition-all" data-filter="all">All (7)</button>
+          <button class="filter-btn px-3 py-1.5 rounded-md bg-white text-black font-semibold transition-all" data-filter="all">All (9)</button>
           <button class="filter-btn px-3 py-1.5 rounded-md text-zinc-400 hover:text-white transition-all" data-filter="ds">Data Science &amp; ML</button>
           <button class="filter-btn px-3 py-1.5 rounded-md text-zinc-400 hover:text-white transition-all" data-filter="ai">Software &amp; AI</button>
           <button class="filter-btn px-3 py-1.5 rounded-md text-zinc-400 hover:text-white transition-all" data-filter="systems">C++ Systems</button>
@@ -168,13 +168,13 @@
             </div>
 
             <p class="text-sm text-zinc-400 leading-relaxed">
-              Machine learning pipeline forecasting geomagnetic storms (SYM-H index) from real-time NASA solar wind telemetry. Implemented Scikit-learn Gradient Boosting models for space weather prediction, paired with an interactive Streamlit visualization dashboard.
+              Machine learning pipeline forecasting geomagnetic storms (SYM-H index) and solar flares at a 15-minute horizon from NASA OMNIWeb solar wind telemetry and NOAA flare reports. Built Parquet-sharded LightGBM models with Isotonic Regression calibration and an interactive Streamlit dashboard.
             </p>
 
             <div class="flex flex-wrap gap-1.5 pt-1">
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Gradient Boosting</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">LightGBM</span>
               <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">NASA Telemetry</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Python</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Isotonic Calibration</span>
               <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Streamlit</span>
             </div>
           </div>
@@ -208,14 +208,14 @@
             </div>
 
             <p class="text-sm text-zinc-400 leading-relaxed">
-              AI-powered fraud detection system leveraging an agentic AI architecture for intelligent, multi-step transaction analysis. Autonomous workflows detect, classify, and flag suspicious financial transactions in real-time, deployed as an interactive Streamlit dashboard.
+              Production fraud detection pipeline processing 590k IEEE-CIS transactions with Optuna-tuned XGBoost (0.9070 AUC-ROC), SMOTE balancing, and SHAP TreeExplainer attribution. Orchestrated via a 5-node LangGraph workflow, FastAPI backend, and Streamlit monitoring dashboard.
             </p>
 
             <div class="flex flex-wrap gap-1.5 pt-1">
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Agentic AI</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Python</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Scikit-learn</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Streamlit</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">XGBoost</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">SHAP &amp; Optuna</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">LangGraph</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">FastAPI</span>
             </div>
           </div>
 
@@ -405,6 +405,72 @@
           </div>
         </div>
 
+        <!-- 8. YouTube Scrapper (Applied AI & RAG) -->
+        <div class="project-card minimal-card rounded-xl p-6 flex flex-col justify-between" data-category="ai ds">
+          <div class="space-y-4">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <span class="text-[11px] font-mono uppercase text-cyan-400 font-semibold tracking-wider">Timestamped RAG &amp; Q&amp;A</span>
+                <h3 class="text-xl font-bold text-white mt-1">YouTube Scrapper</h3>
+              </div>
+              <a href="https://github.com/aryan11singh/Youtube-Scrapper" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-md bg-zinc-900 hover:bg-zinc-800 text-zinc-400 hover:text-white transition-colors">
+                <i data-lucide="github" class="w-4 h-4"></i>
+              </a>
+            </div>
+
+            <p class="text-sm text-zinc-400 leading-relaxed">
+              Timestamp-level RAG engine indexing 126 lecture transcripts (2,933 chunks) in Qdrant with title-boost re-ranking (11/12 top-1, 12/12 top-5 hit rates). Supports grounded Gemini &amp; Groq Q&amp;A with inline timestamp citations, Hinglish queries, and FastAPI + yt-dlp imports.
+            </p>
+
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Qdrant</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Sentence-Transformers</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Gemini &amp; Groq</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">FastAPI</span>
+            </div>
+          </div>
+
+          <div class="pt-5 mt-4 border-t border-zinc-900 flex items-center justify-between text-xs">
+            <span class="text-cyan-400 font-mono">12/12 Top-5 Eval Hit Rate</span>
+            <a href="https://github.com/aryan11singh/Youtube-Scrapper" target="_blank" class="text-zinc-400 hover:text-white flex items-center gap-1">
+              GitHub <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 9. JobSearch (Applied AI & Automation) -->
+        <div class="project-card minimal-card rounded-xl p-6 flex flex-col justify-between" data-category="ai">
+          <div class="space-y-4">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <span class="text-[11px] font-mono uppercase text-emerald-400 font-semibold tracking-wider">ATS Pipeline &amp; LLM Screening</span>
+                <h3 class="text-xl font-bold text-white mt-1">JobSearch</h3>
+              </div>
+              <a href="https://github.com/aryan11singh/JobSearch" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-md bg-zinc-900 hover:bg-zinc-800 text-zinc-400 hover:text-white transition-colors">
+                <i data-lucide="github" class="w-4 h-4"></i>
+              </a>
+            </div>
+
+            <p class="text-sm text-zinc-400 leading-relaxed">
+              Automated ATS crawler pulling Greenhouse, Lever, and Ashby roles with a deterministic regex prefilter that removes ~95% of out-of-scope postings before two-stage Gemini screening, tailored LaTeX resume/cover drafting, and daily GitHub Actions digests.
+            </p>
+
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Python</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Gemini API</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">GitHub Actions</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">pytest</span>
+            </div>
+          </div>
+
+          <div class="pt-5 mt-4 border-t border-zinc-900 flex items-center justify-between text-xs">
+            <span class="text-emerald-400 font-mono">~95% Noise Prefiltered</span>
+            <a href="https://github.com/aryan11singh/JobSearch" target="_blank" class="text-zinc-400 hover:text-white flex items-center gap-1">
+              GitHub <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
       </div>
 
     </section>
@@ -431,11 +497,11 @@
             </div>
             <div class="flex justify-between py-1 border-b border-zinc-900">
               <span>Machine Learning</span>
-              <span class="text-xs font-mono text-zinc-500">Scikit-learn</span>
+              <span class="text-xs font-mono text-zinc-500">XGBoost / LightGBM</span>
             </div>
             <div class="flex justify-between py-1 border-b border-zinc-900">
-              <span>Time-Series / Telemetry</span>
-              <span class="text-xs font-mono text-zinc-500">Gradient Boosting</span>
+              <span>Tuning &amp; Explainability</span>
+              <span class="text-xs font-mono text-zinc-500">Optuna / SHAP</span>
             </div>
             <div class="flex justify-between py-1 border-b border-zinc-900">
               <span>Feature Engineering</span>
@@ -457,11 +523,11 @@
           <div class="space-y-2 text-sm text-zinc-300">
             <div class="flex justify-between py-1 border-b border-zinc-900">
               <span>Vector Databases</span>
-              <span class="text-xs font-mono text-zinc-500">HNSW / KD-Tree</span>
+              <span class="text-xs font-mono text-zinc-500">Qdrant / HNSW</span>
             </div>
             <div class="flex justify-between py-1 border-b border-zinc-900">
-              <span>Local RAG Pipelines</span>
-              <span class="text-xs font-mono text-zinc-500">Ollama / Llama 3.2</span>
+              <span>RAG &amp; Transcription</span>
+              <span class="text-xs font-mono text-zinc-500">Ollama / faster-whisper</span>
             </div>
             <div class="flex justify-between py-1 border-b border-zinc-900">
               <span>Agentic Workflows</span>
@@ -469,11 +535,11 @@
             </div>
             <div class="flex justify-between py-1 border-b border-zinc-900">
               <span>Vector Embeddings</span>
-              <span class="text-xs font-mono text-zinc-500">768D / PCA</span>
+              <span class="text-xs font-mono text-zinc-500">Sentence-Transformers</span>
             </div>
             <div class="flex justify-between py-1">
               <span>LLM Orchestration</span>
-              <span class="text-xs font-mono text-zinc-500">Groq / Pydantic</span>
+              <span class="text-xs font-mono text-zinc-500">Gemini / Groq / Pydantic</span>
             </div>
           </div>
         </div>
