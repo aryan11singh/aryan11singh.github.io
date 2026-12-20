@@ -1,95 +1,74 @@
-// Initialize on DOM load
+document.documentElement.classList.add('js-enabled');
 document.addEventListener('DOMContentLoaded', () => {
-  initNavigation();
-  initProjectFilters();
-  initCopyEmail();
-  initYear();
-});
-
-// Mobile Hamburger Menu & Scroll Navigation
-function initNavigation() {
-  const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-  const mobileMenu = document.getElementById('mobile-menu');
-
-  if (mobileMenuBtn && mobileMenu) {
-    mobileMenuBtn.addEventListener('click', () => {
-      mobileMenu.classList.toggle('hidden');
-    });
-
-    mobileMenu.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        mobileMenu.classList.add('hidden');
-      });
-    });
-  }
-}
-
-// Project Category Filtering (All, Data Science & ML, Software & AI, C++ Systems)
-function initProjectFilters() {
-  const filterBtns = document.querySelectorAll('.filter-btn');
-  const projectCards = document.querySelectorAll('.project-card');
-
-  if (!filterBtns.length) return;
-
-  filterBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      // Toggle button active states
-      filterBtns.forEach(b => {
-        b.classList.remove('bg-white', 'text-black', 'font-semibold');
-        b.classList.add('text-zinc-400', 'hover:text-white', 'bg-zinc-900/60');
-      });
-
-      btn.classList.add('bg-white', 'text-black', 'font-semibold');
-      btn.classList.remove('text-zinc-400', 'hover:text-white', 'bg-zinc-900/60');
-
-      const filter = btn.getAttribute('data-filter');
-
-      projectCards.forEach(card => {
-        const categories = card.getAttribute('data-category') || '';
-        if (filter === 'all' || categories.includes(filter)) {
-          card.style.display = 'flex';
-          setTimeout(() => {
-            card.style.opacity = '1';
-            card.style.transform = 'translateY(0)';
-          }, 10);
-        } else {
-          card.style.opacity = '0';
-          card.style.transform = 'translateY(8px)';
-          setTimeout(() => {
-            card.style.display = 'none';
-          }, 150);
-        }
-      });
-    });
-  });
-}
-
-// Copy Email with Toast Popup
-function initCopyEmail() {
-  const copyBtn = document.getElementById('copy-email-btn');
-  const toast = document.getElementById('toast');
-  const email = '111aryansingh2004@gmail.com';
-
-  if (!copyBtn) return;
-
-  copyBtn.addEventListener('click', () => {
-    navigator.clipboard.writeText(email).then(() => {
-      if (toast) {
-        toast.classList.add('show');
-        setTimeout(() => {
-          toast.classList.remove('show');
-        }, 3200);
+  const menuButton = document.getElementById('mobile-menu-btn');
+  const nav = document.getElementById('main-nav');
+  if (menuButton && nav) {
+    const setMenuOpen = open => {
+      nav.classList.toggle('is-open', open);
+      menuButton.setAttribute('aria-expanded', String(open));
+    };
+    menuButton.addEventListener('click', () => setMenuOpen(menuButton.getAttribute('aria-expanded') !== 'true'));
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenuOpen(false)));
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
+        setMenuOpen(false);
+        menuButton.focus();
       }
-    }).catch(err => {
-      console.error('Failed to copy: ', err);
     });
-  });
-}
-
-// Dynamic Footer Year
-function initYear() {
-  const yearEl = document.getElementById('current-year');
-  if (yearEl) {
-    yearEl.textContent = new Date().getFullYear();
   }
-}
+
+  const buttons = Array.from(document.querySelectorAll('.filter-btn'));
+  const cards = Array.from(document.querySelectorAll('.project-card'));
+  const searchInput = document.getElementById('project-search');
+  const count = document.getElementById('project-count');
+  const empty = document.getElementById('empty-projects');
+  let activeFilter = 'all';
+  const updateProjects = () => {
+    const query = (searchInput?.value || '').trim().toLowerCase();
+    let visible = 0;
+    cards.forEach(card => {
+      const category = (card.dataset.category || '').split(/\s+/);
+      const matchesCategory = activeFilter === 'all' || category.includes(activeFilter);
+      const matchesSearch = (card.dataset.search || card.textContent.toLowerCase()).includes(query);
+      card.hidden = !matchesCategory || !matchesSearch;
+      if (!card.hidden) visible += 1;
+    });
+    if (count) count.textContent = visible + (visible === 1 ? ' project' : ' projects') + (visible === cards.length ? '' : ' of ' + cards.length);
+    if (empty) empty.hidden = visible !== 0;
+  };
+  buttons.forEach(button => button.addEventListener('click', () => {
+    activeFilter = button.dataset.filter;
+    buttons.forEach(item => {
+      const active = item === button;
+      item.classList.toggle('active', active);
+      item.setAttribute('aria-pressed', String(active));
+    });
+    updateProjects();
+  }));
+  searchInput?.addEventListener('input', updateProjects);
+  updateProjects();
+
+  const copy = document.getElementById('copy-email-btn');
+  const toast = document.getElementById('toast');
+  let toastTimer;
+  const showToast = message => {
+    if (!toast) return;
+    clearTimeout(toastTimer);
+    toast.hidden = false;
+    toast.textContent = message;
+    toastTimer = setTimeout(() => { toast.hidden = true; }, 3500);
+  };
+  copy?.addEventListener('click', async () => {
+    const email = document.getElementById('email-address')?.textContent.trim();
+    if (!email) return;
+    try {
+      if (!navigator.clipboard?.writeText) throw new Error('Clipboard unavailable');
+      await navigator.clipboard.writeText(email);
+      showToast('Email copied to clipboard.');
+    } catch {
+      showToast('Copy is unavailable. You can select the email address or open the email link.');
+    }
+  });
+  const year = document.getElementById('current-year');
+  if (year) year.textContent = new Date().getFullYear();
+});
