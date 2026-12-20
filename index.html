@@ -1,778 +1,203 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>aryan11singh</title>
-  <meta name="description" content="Portfolio of aryan11singh — Software Engineer & Data Scientist specializing in Machine Learning pipelines, C++ engines, Python backends, and applied AI tools." />
-  <meta name="author" content="Aryan Singh" />
-  <meta name="keywords" content="aryan11singh, Aryan Singh, Data Science, Machine Learning, AI Engineer, Software Engineer, C++17, Python, LangGraph, Vector Databases, HNSW, DPI, University of Lucknow" />
-  <link rel="canonical" href="https://aryan11singh.github.io" />
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://aryan11singh.github.io" />
-  <meta property="og:title" content="aryan11singh" />
-  <meta property="og:description" content="CS student & Data Science Intern. I build ML pipelines, C++ engines, Python backends, and applied AI tools." />
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="aryan11singh" />
-  <meta name="twitter:description" content="CS student & Data Science Intern. I build ML pipelines, C++ engines, Python backends, and applied AI tools." />
-
-  <!-- Favicon (Removed) -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aryan Singh | Data Science, Applied AI &amp; Software Engineering</title>
+  <meta name="description" content="Portfolio of Aryan Singh, a B.Tech CSE (AI Specialization) student at the University of Lucknow. Explore machine learning, applied AI and systems engineering projects.">
+  <meta name="author" content="Aryan Singh">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aryan Singh — Developer Portfolio">
+  <meta property="og:description" content="Data science, applied AI and software engineering projects.">
+  <meta property="og:url" content="https://aryan11singh.github.io/">
+  <link rel="canonical" href="https://aryan11singh.github.io/">
   <link rel="icon" href="data:,">
-
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
-
-  <!-- Custom Stylesheet -->
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
 </head>
-<body class="bg-[#050505] text-zinc-100 min-h-screen selection:bg-zinc-800 selection:text-white">
-
-  <!-- TOP STATUS ANNOUNCEMENT BAR -->
-  <div class="border-b border-zinc-900 bg-[#09090b]/80 backdrop-blur-sm sticky top-0 z-50">
-    <div class="max-w-5xl mx-auto px-6 h-9 flex items-center justify-between text-xs text-zinc-400">
-      <div class="flex items-center gap-2">
-        <span class="status-dot"></span>
-        <span class="font-normal text-zinc-300">Open to software engineering and data science roles.</span>
-      </div>
-      <div class="hidden sm:flex items-center gap-4 text-zinc-500 font-mono text-[11px]">
-        <span>Lucknow, India</span>
-        <span>&bull;</span>
-        <a href="mailto:111aryansingh2004@gmail.com" class="hover:text-zinc-300 transition-colors">111aryansingh2004@gmail.com</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- MAIN NAVIGATION -->
-  <header class="border-b border-zinc-900 bg-[#050505]">
-    <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
-      
-      <!-- Brand Name -->
-      <a href="#hero" class="text-lg font-bold tracking-tight text-white hover:text-zinc-300 transition-colors">
-        Aryan Singh
-      </a>
-
-      <!-- Desktop Nav -->
-      <nav class="hidden md:flex items-center gap-6 text-sm text-zinc-400">
-        <a href="#work" class="hover:text-white transition-colors">Work</a>
-        <a href="#skills" class="hover:text-white transition-colors">Skills</a>
-        <a href="#experience" class="hover:text-white transition-colors">Experience</a>
-        <a href="./resume.pdf" target="_blank" class="hover:text-white transition-colors flex items-center gap-1">
-          <span>Resume</span>
-          <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-        </a>
-        <a href="https://github.com/aryan11singh" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">GitHub</a>
-        <a href="https://linkedin.com/in/aryan11singh" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">LinkedIn</a>
-        <a href="https://codolio.com/profile/aryansingh1511" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Codolio</a>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Aryan Singh, home"><span class="brand-mark" aria-hidden="true">AS</span><span>Aryan Singh</span></a>
+      <button class="menu-toggle" id="mobile-menu-btn" type="button" aria-controls="main-nav" aria-expanded="false">Menu</button>
+      <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#work">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+        <a class="button button-outline nav-resume" href="./resume.pdf" target="_blank" rel="noopener noreferrer">Resume ↗</a>
       </nav>
-
-      <!-- Mobile Menu Button -->
-      <button id="mobile-menu-btn" class="md:hidden p-2 text-zinc-400 hover:text-white" aria-label="Toggle Menu">
-        <i data-lucide="menu" class="w-5 h-5"></i>
-      </button>
-
-    </div>
-
-    <!-- Mobile Drawer -->
-    <div id="mobile-menu" class="hidden md:hidden border-b border-zinc-900 px-6 py-4 space-y-3 bg-[#08080a] text-sm">
-      <a href="#work" class="block text-zinc-300 hover:text-white">Work</a>
-      <a href="#skills" class="block text-zinc-300 hover:text-white">Skills</a>
-      <a href="#experience" class="block text-zinc-300 hover:text-white">Experience</a>
-      <a href="./resume.pdf" target="_blank" class="block text-zinc-300 hover:text-white">View Resume</a>
-      <div class="pt-2 border-t border-zinc-900 flex items-center gap-4 text-xs text-zinc-500">
-        <a href="https://github.com/aryan11singh" target="_blank" class="hover:text-white">GitHub</a>
-        <a href="https://linkedin.com/in/aryan11singh" target="_blank" class="hover:text-white">LinkedIn</a>
-        <a href="https://codolio.com/profile/aryansingh1511" target="_blank" class="hover:text-white">Codolio</a>
-        <a href="mailto:111aryansingh2004@gmail.com" class="hover:text-white">Email</a>
-      </div>
     </div>
   </header>
 
-  <!-- MAIN CONTENT CONTAINER -->
-  <main class="max-w-5xl mx-auto px-6 py-16 sm:py-24 space-y-28">
-
-    <!-- HERO SECTION (Bold, Minimalist Typography) -->
-    <section id="hero" class="space-y-8 pt-4">
-      
-      <!-- Big Name Display -->
-      <h1 class="text-6xl sm:text-8xl md:text-9xl font-black tracking-tight text-white leading-[0.95]">
-        Aryan<br />Singh
-      </h1>
-
-      <!-- Clean Bio Subtitle -->
-      <p class="text-lg sm:text-2xl text-zinc-300 font-normal max-w-2xl leading-relaxed">
-        CS student (AI Specialization) &amp; Data Science Intern. I build ML pipelines, C++ engines, Python backends and applied AI tools.
-      </p>
-
-      <!-- Buttons -->
-      <div class="flex flex-wrap items-center gap-3 pt-2">
-        <a href="#work" class="btn-primary px-6 py-3 rounded-lg text-sm font-semibold inline-flex items-center gap-2">
-          <span>View work</span>
-          <i data-lucide="arrow-down" class="w-4 h-4"></i>
-        </a>
-        <a href="#contact" class="btn-secondary px-6 py-3 rounded-lg text-sm font-medium inline-flex items-center gap-2">
-          <span>Contact me</span>
-        </a>
-        <a href="./resume.pdf" target="_blank" class="btn-secondary px-5 py-3 rounded-lg text-sm font-medium inline-flex items-center gap-2">
-          <i data-lucide="file-text" class="w-4 h-4 text-zinc-400"></i>
-          <span>Resume</span>
-        </a>
+  <main id="main" class="container">
+    <section id="top" class="hero">
+      <div class="hero-content">
+        <p class="hero-status"><span aria-hidden="true"></span> Open to software engineering and data science roles</p>
+        <h1>Aryan Singh<span>.</span></h1>
+        <p class="hero-role">Data Science <span>·</span> Applied AI <span>·</span> Software Engineering</p>
+        <p class="hero-description">I build end-to-end machine learning and AI applications, from data pipelines and model evaluation to APIs, interfaces and deployment. B.Tech CSE (AI Specialization), University of Lucknow.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#work">Explore projects <span aria-hidden="true">↓</span></a><a class="button button-outline" href="./resume.pdf" target="_blank" rel="noopener noreferrer">View resume ↗</a></div>
+        <div class="hero-links"><a href="https://github.com/aryan11singh" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://linkedin.com/in/aryan11singh" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://codolio.com/profile/aryansingh1511" target="_blank" rel="noopener noreferrer">Codolio ↗</a><a href="mailto:111aryansingh2004@gmail.com">Email ↗</a></div>
       </div>
-
+      <aside class="hero-aside" aria-label="Profile at a glance">
+        <span class="aside-title">Profile</span>
+        <dl class="profile-details">
+          <div><dt>Education</dt><dd>B.Tech CSE (AI), 2023–2027</dd></div>
+          <div><dt>University</dt><dd>University of Lucknow</dd></div>
+          <div><dt>Training</dt><dd>E&amp;ICT Academy, IIT Kanpur</dd></div>
+          <div><dt>Based in</dt><dd>Lucknow, India</dd></div>
+        </dl>
+        <div class="aside-footer"><span class="aside-dot" aria-hidden="true"></span> Python · C++ · TypeScript</div>
+      </aside>
     </section>
 
-    <!-- SECTION: FEATURED WORK -->
-    <section id="work" class="space-y-8 scroll-mt-20">
-      
-      <!-- Section Header with Filter Tabs -->
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-zinc-900 pb-5">
-        <div>
-          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">Selected Projects</h2>
-          <p class="text-sm text-zinc-400 mt-1">Data Science models, AI systems, and C++ software engineering</p>
+    <section id="work" class="section">
+      <div class="section-heading"><div><h2>Selected projects</h2><p>Machine learning, applied AI, full-stack tools and systems.</p></div><a href="https://github.com/aryan11singh?tab=repositories" class="text-link" target="_blank" rel="noopener noreferrer">All repositories ↗</a></div>
+      <div class="project-toolbar">
+        <div class="filters" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="ml" aria-pressed="false">Data Science</button>
+          <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">Applied AI</button>
+          <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Full-stack</button>
+          <button type="button" class="filter-btn" data-filter="systems" aria-pressed="false">Systems</button>
         </div>
-
-        <!-- Filter Buttons -->
-        <div class="flex flex-wrap items-center gap-1.5 p-1 rounded-lg bg-zinc-950 border border-zinc-900 text-xs">
-          <button class="filter-btn px-3 py-1.5 rounded-md bg-white text-black font-semibold transition-all" data-filter="all">All (9)</button>
-          <button class="filter-btn px-3 py-1.5 rounded-md text-zinc-400 hover:text-white transition-all" data-filter="ds">Data Science &amp; ML</button>
-          <button class="filter-btn px-3 py-1.5 rounded-md text-zinc-400 hover:text-white transition-all" data-filter="ai">Software &amp; AI</button>
-          <button class="filter-btn px-3 py-1.5 rounded-md text-zinc-400 hover:text-white transition-all" data-filter="systems">C++ Systems</button>
-        </div>
+        <label class="search-label"><span class="sr-only">Search projects</span><input type="search" id="project-search" placeholder="Search projects or tools…" autocomplete="off"></label>
       </div>
-
-      <!-- Project Cards Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-
-        <!-- 1. Solar Wind Forecaster (Data Science & ML) -->
-        <div class="project-card minimal-card rounded-xl p-6 flex flex-col justify-between" data-category="ds">
-          <div class="space-y-4">
-            <div class="flex items-start justify-between gap-3">
-              <div>
-                <span class="text-[11px] font-mono uppercase text-emerald-400 font-semibold tracking-wider">Data Science &amp; Space Weather</span>
-                <h3 class="text-xl font-bold text-white mt-1">Solar Wind Forecaster</h3>
-              </div>
-              <div class="flex items-center gap-2">
-                <a href="https://solar-wind-forecaster.streamlit.app/" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-md bg-zinc-900 hover:bg-zinc-800 text-emerald-400 hover:text-white transition-colors" title="Live Demo">
-                  <i data-lucide="external-link" class="w-4 h-4"></i>
-                </a>
-                <a href="https://github.com/aryan11singh/Solar-Wind-Forecaster" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-md bg-zinc-900 hover:bg-zinc-800 text-zinc-400 hover:text-white transition-colors" title="Source Code">
-                  <i data-lucide="github" class="w-4 h-4"></i>
-                </a>
-              </div>
-            </div>
-
-            <p class="text-sm text-zinc-400 leading-relaxed">
-              Machine learning pipeline forecasting geomagnetic storms (SYM-H index) and solar flares at a 15-minute horizon from NASA OMNIWeb solar wind telemetry and NOAA flare reports. Built Parquet-sharded LightGBM models with Isotonic Regression calibration and an interactive Streamlit dashboard.
-            </p>
-
-            <div class="flex flex-wrap gap-1.5 pt-1">
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">LightGBM</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">NASA Telemetry</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Isotonic Calibration</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Streamlit</span>
-            </div>
-          </div>
-
-          <div class="pt-5 mt-4 border-t border-zinc-900 flex items-center justify-between text-xs">
-            <a href="https://solar-wind-forecaster.streamlit.app/" target="_blank" class="text-emerald-400 font-mono hover:underline flex items-center gap-1.5">
-              <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span> Live Demo
-            </a>
-            <a href="https://github.com/aryan11singh/Solar-Wind-Forecaster" target="_blank" class="text-zinc-400 hover:text-white flex items-center gap-1">
-              GitHub <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- 2. Agentic Fraud Sentinel (Data Science & ML / AI) -->
-        <div class="project-card minimal-card rounded-xl p-6 flex flex-col justify-between" data-category="ds ai">
-          <div class="space-y-4">
-            <div class="flex items-start justify-between gap-3">
-              <div>
-                <span class="text-[11px] font-mono uppercase text-yellow-400 font-semibold tracking-wider">Applied AI &amp; Fraud Detection</span>
-                <h3 class="text-xl font-bold text-white mt-1">Agentic Fraud Sentinel</h3>
-              </div>
-              <div class="flex items-center gap-2">
-                <a href="https://agentic-fraud-sentinels.streamlit.app/" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-md bg-zinc-900 hover:bg-zinc-800 text-yellow-400 hover:text-white transition-colors" title="Live Demo">
-                  <i data-lucide="external-link" class="w-4 h-4"></i>
-                </a>
-                <a href="https://github.com/aryan11singh/Agentic-Fraud-Sentinel" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-md bg-zinc-900 hover:bg-zinc-800 text-zinc-400 hover:text-white transition-colors" title="Source Code">
-                  <i data-lucide="github" class="w-4 h-4"></i>
-                </a>
-              </div>
-            </div>
-
-            <p class="text-sm text-zinc-400 leading-relaxed">
-              Production fraud detection pipeline processing 590k IEEE-CIS transactions with Optuna-tuned XGBoost (0.9070 AUC-ROC), SMOTE balancing, and SHAP TreeExplainer attribution. Orchestrated via a 5-node LangGraph workflow, FastAPI backend, and Streamlit monitoring dashboard.
-            </p>
-
-            <div class="flex flex-wrap gap-1.5 pt-1">
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">XGBoost</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">SHAP &amp; Optuna</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">LangGraph</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">FastAPI</span>
-            </div>
-          </div>
-
-          <div class="pt-5 mt-4 border-t border-zinc-900 flex items-center justify-between text-xs">
-            <a href="https://agentic-fraud-sentinels.streamlit.app/" target="_blank" class="text-yellow-400 font-mono hover:underline flex items-center gap-1.5">
-              <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span> Live Demo
-            </a>
-            <a href="https://github.com/aryan11singh/Agentic-Fraud-Sentinel" target="_blank" class="text-zinc-400 hover:text-white flex items-center gap-1">
-              GitHub <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- 3. Your-Own-AI (AI / C++ Systems) -->
-        <div class="project-card minimal-card rounded-xl p-6 flex flex-col justify-between" data-category="ai systems">
-          <div class="space-y-4">
-            <div class="flex items-start justify-between gap-3">
-              <div>
-                <span class="text-[11px] font-mono uppercase text-cyan-400 font-semibold tracking-wider">C++ Vector DB &amp; Local RAG</span>
-                <h3 class="text-xl font-bold text-white mt-1">Your-Own-AI</h3>
-              </div>
-              <a href="https://github.com/aryan11singh/Your-Own-AI" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-md bg-zinc-900 hover:bg-zinc-800 text-zinc-400 hover:text-white transition-colors">
-                <i data-lucide="github" class="w-4 h-4"></i>
-              </a>
-            </div>
-
-            <p class="text-sm text-zinc-400 leading-relaxed">
-              Custom C++ vector database implementing HNSW multilayer graph indexing for O(log N) approximate nearest neighbor search alongside KD-Tree and brute-force benchmarks. Built an offline RAG pipeline integrating Ollama (768D embeddings), 2D PCA projection, and embedded REST API.
-            </p>
-
-            <div class="flex flex-wrap gap-1.5 pt-1">
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">C++17</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">HNSW Index</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">KD-Tree</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Ollama RAG</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">2D PCA</span>
-            </div>
-          </div>
-
-          <div class="pt-5 mt-4 border-t border-zinc-900 flex items-center justify-between text-xs">
-            <span class="text-cyan-400 font-mono">O(log N) ANN Vector Search</span>
-            <a href="https://github.com/aryan11singh/Your-Own-AI" target="_blank" class="text-zinc-400 hover:text-white flex items-center gap-1">
-              GitHub <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- 4. Synctax (Software Engineering & Cloud) -->
-        <div class="project-card minimal-card rounded-xl p-6 flex flex-col justify-between" data-category="ai systems">
-          <div class="space-y-4">
-            <div class="flex items-start justify-between gap-3">
-              <div>
-                <span class="text-[11px] font-mono uppercase text-blue-400 font-semibold tracking-wider">Real-Time CRDT &amp; Sandboxing</span>
-                <h3 class="text-xl font-bold text-white mt-1">Synctax</h3>
-              </div>
-              <div class="flex items-center gap-2">
-                <a href="https://synctax.vercel.app" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-md bg-zinc-900 hover:bg-zinc-800 text-blue-400 hover:text-white transition-colors" title="Live Demo">
-                  <i data-lucide="external-link" class="w-4 h-4"></i>
-                </a>
-                <a href="https://github.com/aryan11singh/synctax" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-md bg-zinc-900 hover:bg-zinc-800 text-zinc-400 hover:text-white transition-colors" title="Source Code">
-                  <i data-lucide="github" class="w-4 h-4"></i>
-                </a>
-              </div>
-            </div>
-
-            <p class="text-sm text-zinc-400 leading-relaxed">
-              Browser-based real-time collaborative code editor with Yjs CRDTs, Monaco, and WebSockets (&lt;100ms multi-user sync). Isolated execution engine utilizing disposable gVisor (runsc) sandboxes &amp; BullMQ to enforce cgroup v2 limits and seccomp profiles, backed by Fastify 5, PostgreSQL 16, Redis 7, and Claude AI review.
-            </p>
-
-            <div class="flex flex-wrap gap-1.5 pt-1">
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">TypeScript</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">React</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Yjs CRDTs</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">gVisor (runsc)</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Fastify 5</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">PostgreSQL</span>
-            </div>
-          </div>
-
-          <div class="pt-5 mt-4 border-t border-zinc-900 flex items-center justify-between text-xs">
-            <a href="https://synctax.vercel.app" target="_blank" class="text-blue-400 font-mono hover:underline flex items-center gap-1.5">
-              <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span> Live Demo
-            </a>
-            <a href="https://github.com/aryan11singh/synctax" target="_blank" class="text-zinc-400 hover:text-white flex items-center gap-1">
-              GitHub <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- 5. DPI-Engine (C++ Systems & Networking) -->
-        <div class="project-card minimal-card rounded-xl p-6 flex flex-col justify-between" data-category="systems">
-          <div class="space-y-4">
-            <div class="flex items-start justify-between gap-3">
-              <div>
-                <span class="text-[11px] font-mono uppercase text-purple-400 font-semibold tracking-wider">C++17 High-Throughput Networking</span>
-                <h3 class="text-xl font-bold text-white mt-1">DPI-Engine</h3>
-              </div>
-              <a href="https://github.com/aryan11singh/DPI-Engine" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-md bg-zinc-900 hover:bg-zinc-800 text-zinc-400 hover:text-white transition-colors">
-                <i data-lucide="github" class="w-4 h-4"></i>
-              </a>
-            </div>
-
-            <p class="text-sm text-zinc-400 leading-relaxed">
-              C++17 Deep Packet Inspection engine parsing raw PCAP streams and reconstructing TCP/UDP flows via 5-tuple tracking. Layer-7 protocol identification extracting TLS Client Hello SNI and HTTP Host headers, with multithreaded load balancing and atomic fast-path cache.
-            </p>
-
-            <div class="flex flex-wrap gap-1.5 pt-1">
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">C++17</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">PCAP</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">TCP/IP Reassembly</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">TLS SNI</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Atomic Fast-Path</span>
-            </div>
-          </div>
-
-          <div class="pt-5 mt-4 border-t border-zinc-900 flex items-center justify-between text-xs">
-            <span class="text-purple-400 font-mono">Zero-Copy Flow Reassembly</span>
-            <a href="https://github.com/aryan11singh/DPI-Engine" target="_blank" class="text-zinc-400 hover:text-white flex items-center gap-1">
-              GitHub <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- 6. DishPatch (Applied AI & Agentic) -->
-        <div class="project-card minimal-card rounded-xl p-6 flex flex-col justify-between" data-category="ai">
-          <div class="space-y-4">
-            <div class="flex items-start justify-between gap-3">
-              <div>
-                <span class="text-[11px] font-mono uppercase text-emerald-400 font-semibold tracking-wider">Agentic AI &amp; LangGraph</span>
-                <h3 class="text-xl font-bold text-white mt-1">DishPatch</h3>
-              </div>
-              <div class="flex items-center gap-2">
-                <a href="https://restaurants-agents.streamlit.app/" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-md bg-zinc-900 hover:bg-zinc-800 text-emerald-400 hover:text-white transition-colors" title="Live Demo">
-                  <i data-lucide="external-link" class="w-4 h-4"></i>
-                </a>
-                <a href="https://github.com/aryan11singh/DishPatch" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-md bg-zinc-900 hover:bg-zinc-800 text-zinc-400 hover:text-white transition-colors" title="Source Code">
-                  <i data-lucide="github" class="w-4 h-4"></i>
-                </a>
-              </div>
-            </div>
-
-            <p class="text-sm text-zinc-400 leading-relaxed">
-              Stateful multi-turn AI restaurant ordering &amp; kitchen lifecycle agent built with LangGraph, Groq, FastAPI, and Streamlit. Leveraged structured Pydantic outputs for dynamic intent parsing, real-time inventory validation, and human-in-the-loop fallback.
-            </p>
-
-            <div class="flex flex-wrap gap-1.5 pt-1">
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">LangGraph</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Groq LLM</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">FastAPI</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Pydantic</span>
-            </div>
-          </div>
-
-          <div class="pt-5 mt-4 border-t border-zinc-900 flex items-center justify-between text-xs">
-            <a href="https://restaurants-agents.streamlit.app/" target="_blank" class="text-emerald-400 font-mono hover:underline flex items-center gap-1.5">
-              <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span> Live Demo
-            </a>
-            <a href="https://github.com/aryan11singh/DishPatch" target="_blank" class="text-zinc-400 hover:text-white flex items-center gap-1">
-              GitHub <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- 7. UPI-Mesh (Software Engineering & Security) -->
-        <div class="project-card minimal-card rounded-xl p-6 flex flex-col justify-between" data-category="systems">
-          <div class="space-y-4">
-            <div class="flex items-start justify-between gap-3">
-              <div>
-                <span class="text-[11px] font-mono uppercase text-rose-400 font-semibold tracking-wider">Offline Cryptography</span>
-                <h3 class="text-xl font-bold text-white mt-1">UPI-Mesh</h3>
-              </div>
-              <div class="flex items-center gap-2">
-                <a href="https://upi-mesh-xftp.onrender.com" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-md bg-zinc-900 hover:bg-zinc-800 text-rose-400 hover:text-white transition-colors" title="Live Demo">
-                  <i data-lucide="external-link" class="w-4 h-4"></i>
-                </a>
-                <a href="https://github.com/aryan11singh/UPI-Mesh" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-md bg-zinc-900 hover:bg-zinc-800 text-zinc-400 hover:text-white transition-colors" title="Source Code">
-                  <i data-lucide="github" class="w-4 h-4"></i>
-                </a>
-              </div>
-            </div>
-
-            <p class="text-sm text-zinc-400 leading-relaxed">
-              Offline-first payment network backend with SQLite and Zero-Trust authorization. Server-side PIN hash validation and hybrid RSA-2048 / AES-256-GCM encryption for transactions settled over simulated Bluetooth mesh.
-            </p>
-
-            <div class="flex flex-wrap gap-1.5 pt-1">
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Python</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">RSA-2048</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">AES-256-GCM</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Zero-Trust</span>
-            </div>
-          </div>
-
-          <div class="pt-5 mt-4 border-t border-zinc-900 flex items-center justify-between text-xs">
-            <a href="https://upi-mesh-xftp.onrender.com" target="_blank" class="text-rose-400 font-mono hover:underline flex items-center gap-1.5">
-              <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span> Live Demo
-            </a>
-            <a href="https://github.com/aryan11singh/UPI-Mesh" target="_blank" class="text-zinc-400 hover:text-white flex items-center gap-1">
-              GitHub <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- 8. YouTube Scrapper (Applied AI & RAG) -->
-        <div class="project-card minimal-card rounded-xl p-6 flex flex-col justify-between" data-category="ai ds">
-          <div class="space-y-4">
-            <div class="flex items-start justify-between gap-3">
-              <div>
-                <span class="text-[11px] font-mono uppercase text-cyan-400 font-semibold tracking-wider">Timestamped RAG &amp; Q&amp;A</span>
-                <h3 class="text-xl font-bold text-white mt-1">YouTube Scrapper</h3>
-              </div>
-              <div class="flex items-center gap-2">
-                <a href="https://youtube-scrapper-ica6.onrender.com" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-md bg-zinc-900 hover:bg-zinc-800 text-cyan-400 hover:text-white transition-colors" title="Live Demo">
-                  <i data-lucide="external-link" class="w-4 h-4"></i>
-                </a>
-                <a href="https://github.com/aryan11singh/Youtube-Scrapper" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-md bg-zinc-900 hover:bg-zinc-800 text-zinc-400 hover:text-white transition-colors" title="Source Code">
-                  <i data-lucide="github" class="w-4 h-4"></i>
-                </a>
-              </div>
-            </div>
-
-            <p class="text-sm text-zinc-400 leading-relaxed">
-              Timestamp-level RAG engine indexing 126 lecture transcripts (2,933 chunks) in Qdrant with title-boost re-ranking (11/12 top-1, 12/12 top-5 hit rates). Supports grounded Gemini &amp; Groq Q&amp;A with inline timestamp citations, Hinglish queries, and FastAPI + yt-dlp imports.
-            </p>
-
-            <div class="flex flex-wrap gap-1.5 pt-1">
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Qdrant</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Sentence-Transformers</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Gemini &amp; Groq</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">FastAPI</span>
-            </div>
-          </div>
-
-          <div class="pt-5 mt-4 border-t border-zinc-900 flex items-center justify-between text-xs">
-            <a href="https://youtube-scrapper-ica6.onrender.com" target="_blank" class="text-cyan-400 font-mono hover:underline flex items-center gap-1.5">
-              <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span> Live Demo
-            </a>
-            <a href="https://github.com/aryan11singh/Youtube-Scrapper" target="_blank" class="text-zinc-400 hover:text-white flex items-center gap-1">
-              GitHub <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- 9. JobSearch (Applied AI & Automation) -->
-        <div class="project-card minimal-card rounded-xl p-6 flex flex-col justify-between" data-category="ai">
-          <div class="space-y-4">
-            <div class="flex items-start justify-between gap-3">
-              <div>
-                <span class="text-[11px] font-mono uppercase text-emerald-400 font-semibold tracking-wider">ATS Pipeline &amp; LLM Screening</span>
-                <h3 class="text-xl font-bold text-white mt-1">JobSearch</h3>
-              </div>
-              <a href="https://github.com/aryan11singh/JobSearch" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-md bg-zinc-900 hover:bg-zinc-800 text-zinc-400 hover:text-white transition-colors">
-                <i data-lucide="github" class="w-4 h-4"></i>
-              </a>
-            </div>
-
-            <p class="text-sm text-zinc-400 leading-relaxed">
-              Automated ATS crawler pulling Greenhouse, Lever, and Ashby roles with a deterministic regex prefilter that removes ~95% of out-of-scope postings before two-stage Gemini screening, tailored LaTeX resume/cover drafting, and daily GitHub Actions digests.
-            </p>
-
-            <div class="flex flex-wrap gap-1.5 pt-1">
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Python</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">Gemini API</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">GitHub Actions</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-zinc-300 border border-zinc-800">pytest</span>
-            </div>
-          </div>
-
-          <div class="pt-5 mt-4 border-t border-zinc-900 flex items-center justify-between text-xs">
-            <span class="text-emerald-400 font-mono">~95% Noise Prefiltered</span>
-            <a href="https://github.com/aryan11singh/JobSearch" target="_blank" class="text-zinc-400 hover:text-white flex items-center gap-1">
-              GitHub <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
+      <p class="result-count" id="project-count" aria-live="polite">12 projects</p>
+      <div class="project-grid" id="project-grid">
+      <article class="project-card project-featured" data-category="ml ai" data-search="agentic fraud sentinel fraud detection · explainable ai a fraud detection pipeline for the ieee-cis dataset with temporal splitting, xgboost risk scoring, shap feature attributions and agent-based decisions. 0.9070 roc-auc · 0.5758 pr-auc (documented tuned model) xgboost shap optuna langgraph fastapi">
+        <div class="project-top"><span class="project-category">Fraud detection · Explainable AI</span><a class="project-source" href="https://github.com/aryan11singh/Agentic-Fraud-Sentinel" target="_blank" rel="noopener noreferrer" aria-label="Agentic Fraud Sentinel source code on GitHub">GitHub ↗</a></div>
+        <h3>Agentic Fraud Sentinel</h3>
+        <p>A fraud detection pipeline for the IEEE-CIS dataset with temporal splitting, XGBoost risk scoring, SHAP feature attributions and agent-based decisions.</p>
+        <p class="project-result">0.9070 ROC-AUC · 0.5758 PR-AUC (documented tuned model)</p>
+        <ul class="tags" aria-label="Technologies"><li>XGBoost</li><li>SHAP</li><li>Optuna</li><li>LangGraph</li><li>FastAPI</li></ul>
+        <a class="demo-link" href="https://agentic-fraud-sentinels.streamlit.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Agentic Fraud Sentinel demo">View demo <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="project-card project-featured" data-category="ai web" data-search="youtube scrapper retrieval-augmented generation import public youtube videos and playlists, ask questions about their transcripts, and jump to approximate timestamp citations. an optional lecture collection supports vector retrieval. timestamped video q&amp;a gemini qdrant fastapi yt-dlp">
+        <div class="project-top"><span class="project-category">Retrieval-augmented generation</span><a class="project-source" href="https://github.com/aryan11singh/Youtube-Scrapper" target="_blank" rel="noopener noreferrer" aria-label="YouTube Scrapper source code on GitHub">GitHub ↗</a></div>
+        <h3>YouTube Scrapper</h3>
+        <p>Import public YouTube videos and playlists, ask questions about their transcripts, and jump to approximate timestamp citations. An optional lecture collection supports vector retrieval.</p>
+        <p class="project-result">Timestamped video Q&amp;A</p>
+        <ul class="tags" aria-label="Technologies"><li>Gemini</li><li>Qdrant</li><li>FastAPI</li><li>yt-dlp</li></ul>
+        <a class="demo-link" href="https://youtube-scrapper-ica6.onrender.com" target="_blank" rel="noopener noreferrer" aria-label="Open YouTube Scrapper demo">View demo <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="project-card" data-category="web systems" data-search="synctax real-time developer tools collaborative browser code editor with conflict-free yjs synchronization, shared cursors, ai code review and isolated code execution. collaborative editing + sandboxed execution typescript react yjs fastify postgresql redis">
+        <div class="project-top"><span class="project-category">Real-time developer tools</span><a class="project-source" href="https://github.com/aryan11singh/synctax" target="_blank" rel="noopener noreferrer" aria-label="Synctax source code on GitHub">GitHub ↗</a></div>
+        <h3>Synctax</h3>
+        <p>Collaborative browser code editor with conflict-free Yjs synchronization, shared cursors, AI code review and isolated code execution.</p>
+        <p class="project-result">Collaborative editing + sandboxed execution</p>
+        <ul class="tags" aria-label="Technologies"><li>TypeScript</li><li>React</li><li>Yjs</li><li>Fastify</li><li>PostgreSQL</li><li>Redis</li></ul>
+        <a class="demo-link" href="https://synctax.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Synctax demo">View demo <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="project-card" data-category="ml" data-search="solar wind forecaster time-series machine learning a forecasting pipeline for geomagnetic storm risk, sym-h and solar flares using nasa omniweb telemetry and noaa reports. 15-minute forecasting horizon lightgbm pandas pyarrow streamlit">
+        <div class="project-top"><span class="project-category">Time-series machine learning</span><a class="project-source" href="https://github.com/aryan11singh/Solar-Wind-Forecaster" target="_blank" rel="noopener noreferrer" aria-label="Solar Wind Forecaster source code on GitHub">GitHub ↗</a></div>
+        <h3>Solar Wind Forecaster</h3>
+        <p>A forecasting pipeline for geomagnetic storm risk, SYM-H and solar flares using NASA OMNIWeb telemetry and NOAA reports.</p>
+        <p class="project-result">15-minute forecasting horizon</p>
+        <ul class="tags" aria-label="Technologies"><li>LightGBM</li><li>Pandas</li><li>PyArrow</li><li>Streamlit</li></ul>
+        <a class="demo-link" href="https://solar-wind-forecaster.streamlit.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Solar Wind Forecaster demo">View demo <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="project-card" data-category="ai systems" data-search="your own ai vector search · local ai custom c++ vector database with hnsw, kd-tree and brute-force search, plus a local ollama-powered rag pipeline and pca visualization. three vector search algorithms c++17 hnsw ollama rest api">
+        <div class="project-top"><span class="project-category">Vector search · Local AI</span><a class="project-source" href="https://github.com/aryan11singh/Your-Own-AI" target="_blank" rel="noopener noreferrer" aria-label="Your Own AI source code on GitHub">GitHub ↗</a></div>
+        <h3>Your Own AI</h3>
+        <p>Custom C++ vector database with HNSW, KD-Tree and brute-force search, plus a local Ollama-powered RAG pipeline and PCA visualization.</p>
+        <p class="project-result">Three vector search algorithms</p>
+        <ul class="tags" aria-label="Technologies"><li>C++17</li><li>HNSW</li><li>Ollama</li><li>REST API</li></ul>
+        <a class="demo-link" href="https://github.com/aryan11singh/Your-Own-AI" target="_blank" rel="noopener noreferrer">Explore project <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="project-card" data-category="systems" data-search="dpi engine networking · systems programming multithreaded pcap packet analyzer that reconstructs tcp/udp flows and classifies traffic through tls sni and http host inspection. single- and multi-threaded implementations c++17 cmake pcap tcp/ip">
+        <div class="project-top"><span class="project-category">Networking · Systems programming</span><a class="project-source" href="https://github.com/aryan11singh/DPI-Engine" target="_blank" rel="noopener noreferrer" aria-label="DPI Engine source code on GitHub">GitHub ↗</a></div>
+        <h3>DPI Engine</h3>
+        <p>Multithreaded PCAP packet analyzer that reconstructs TCP/UDP flows and classifies traffic through TLS SNI and HTTP Host inspection.</p>
+        <p class="project-result">Single- and multi-threaded implementations</p>
+        <ul class="tags" aria-label="Technologies"><li>C++17</li><li>CMake</li><li>PCAP</li><li>TCP/IP</li></ul>
+        <a class="demo-link" href="https://github.com/aryan11singh/DPI-Engine" target="_blank" rel="noopener noreferrer">Explore project <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="project-card" data-category="web systems" data-search="upi-mesh offline payments simulation simulated offline-first payment messages over a bluetooth mesh, with hybrid encryption, replay protection and idempotent ledger settlement. offline payment simulation python fastapi sqlite rsa/aes-gcm">
+        <div class="project-top"><span class="project-category">Offline payments simulation</span><a class="project-source" href="https://github.com/aryan11singh/UPI-Mesh" target="_blank" rel="noopener noreferrer" aria-label="UPI-Mesh source code on GitHub">GitHub ↗</a></div>
+        <h3>UPI-Mesh</h3>
+        <p>Simulated offline-first payment messages over a Bluetooth mesh, with hybrid encryption, replay protection and idempotent ledger settlement.</p>
+        <p class="project-result">Offline payment simulation</p>
+        <ul class="tags" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>SQLite</li><li>RSA/AES-GCM</li></ul>
+        <a class="demo-link" href="https://upi-mesh-xftp.onrender.com" target="_blank" rel="noopener noreferrer" aria-label="Open UPI-Mesh demo">View demo <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="project-card" data-category="ai web" data-search="dishpatch conversational ai stateful restaurant ordering agent with structured intent parsing, inventory validation and simulated kitchen workflow management. multi-turn order management langgraph groq fastapi streamlit">
+        <div class="project-top"><span class="project-category">Conversational AI</span><a class="project-source" href="https://github.com/aryan11singh/DishPatch" target="_blank" rel="noopener noreferrer" aria-label="DishPatch source code on GitHub">GitHub ↗</a></div>
+        <h3>DishPatch</h3>
+        <p>Stateful restaurant ordering agent with structured intent parsing, inventory validation and simulated kitchen workflow management.</p>
+        <p class="project-result">Multi-turn order management</p>
+        <ul class="tags" aria-label="Technologies"><li>LangGraph</li><li>Groq</li><li>FastAPI</li><li>Streamlit</li></ul>
+        <a class="demo-link" href="https://restaurants-agents.streamlit.app/" target="_blank" rel="noopener noreferrer" aria-label="Open DishPatch demo">View demo <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="project-card" data-category="ml web" data-search="space weather sentinel space weather analytics space weather monitoring dashboard with solar wind ingestion, temporal features, storm risk and sym-h forecasting models. nasa and noaa data pipeline python lightgbm pandas web ui">
+        <div class="project-top"><span class="project-category">Space weather analytics</span><a class="project-source" href="https://github.com/aryan11singh/SPACE-WEATHER-SENTINEL" target="_blank" rel="noopener noreferrer" aria-label="Space Weather Sentinel source code on GitHub">GitHub ↗</a></div>
+        <h3>Space Weather Sentinel</h3>
+        <p>Space weather monitoring dashboard with solar wind ingestion, temporal features, storm risk and SYM-H forecasting models.</p>
+        <p class="project-result">NASA and NOAA data pipeline</p>
+        <ul class="tags" aria-label="Technologies"><li>Python</li><li>LightGBM</li><li>Pandas</li><li>Web UI</li></ul>
+        <a class="demo-link" href="https://github.com/aryan11singh/SPACE-WEATHER-SENTINEL" target="_blank" rel="noopener noreferrer">Explore project <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="project-card" data-category="web" data-search="solar weather monitoring system interactive monitoring interactive dashboard combining local space-weather datasets with live earth weather and geocoding through a python proxy. space and earth weather dashboard javascript python open-meteo nominatim">
+        <div class="project-top"><span class="project-category">Interactive monitoring</span><a class="project-source" href="https://github.com/aryan11singh/Solar-weather-monitoring-system" target="_blank" rel="noopener noreferrer" aria-label="Solar Weather Monitoring System source code on GitHub">GitHub ↗</a></div>
+        <h3>Solar Weather Monitoring System</h3>
+        <p>Interactive dashboard combining local space-weather datasets with live Earth weather and geocoding through a Python proxy.</p>
+        <p class="project-result">Space and Earth weather dashboard</p>
+        <ul class="tags" aria-label="Technologies"><li>JavaScript</li><li>Python</li><li>Open-Meteo</li><li>Nominatim</li></ul>
+        <a class="demo-link" href="https://solar-weather-monitoring.onrender.com" target="_blank" rel="noopener noreferrer" aria-label="Open Solar Weather Monitoring System demo">View demo <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="project-card" data-category="ai web" data-search="jobsearch ai workflow automation automated job discovery across ats boards, deterministic filtering, llm-assisted screening and application tracking. automated job digests python gemini github actions pytest">
+        <div class="project-top"><span class="project-category">AI workflow automation</span><a class="project-source" href="https://github.com/aryan11singh/JobSearch" target="_blank" rel="noopener noreferrer" aria-label="JobSearch source code on GitHub">GitHub ↗</a></div>
+        <h3>JobSearch</h3>
+        <p>Automated job discovery across ATS boards, deterministic filtering, LLM-assisted screening and application tracking.</p>
+        <p class="project-result">Automated job digests</p>
+        <ul class="tags" aria-label="Technologies"><li>Python</li><li>Gemini</li><li>GitHub Actions</li><li>pytest</li></ul>
+        <a class="demo-link" href="https://github.com/aryan11singh/JobSearch" target="_blank" rel="noopener noreferrer">Explore project <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="project-card" data-category="ml web" data-search="quiz management system data analytics · education python assessment and data analytics platform with timed quizzes, leaderboards, sqlite records and performance visualization. iit kanpur training project python sqlite pandas streamlit">
+        <div class="project-top"><span class="project-category">Data analytics · Education</span><a class="project-source" href="https://github.com/aryan11singh/Quiz-Management-System" target="_blank" rel="noopener noreferrer" aria-label="Quiz Management System source code on GitHub">GitHub ↗</a></div>
+        <h3>Quiz Management System</h3>
+        <p>Python assessment and data analytics platform with timed quizzes, leaderboards, SQLite records and performance visualization.</p>
+        <p class="project-result">IIT Kanpur training project</p>
+        <ul class="tags" aria-label="Technologies"><li>Python</li><li>SQLite</li><li>Pandas</li><li>Streamlit</li></ul>
+        <a class="demo-link" href="https://quizmanagementsystem.streamlit.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Quiz Management System demo">View demo <span aria-hidden="true">↗</span></a>
+      </article>
       </div>
-
+      <p class="empty-state" id="empty-projects" hidden>No projects match your search. Try a different term or category.</p>
     </section>
 
-    <!-- SECTION: TECHNICAL SKILLS -->
-    <section id="skills" class="space-y-8 scroll-mt-20">
-      <div class="border-b border-zinc-900 pb-5">
-        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">Technical Skills</h2>
-        <p class="text-sm text-zinc-400 mt-1">Tools and frameworks categorized across Data Science, AI, and Software Engineering</p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-
-        <!-- Category 1: Data Science & ML -->
-        <div class="minimal-card rounded-xl p-6 space-y-4">
-          <div class="flex items-center gap-2.5 text-emerald-400 font-semibold text-sm">
-            <i data-lucide="bar-chart-3" class="w-4 h-4"></i>
-            <span>Data Science &amp; ML</span>
-          </div>
-          <div class="space-y-2 text-sm text-zinc-300">
-            <div class="flex justify-between py-1 border-b border-zinc-900">
-              <span>Python (Data Science)</span>
-              <span class="text-xs font-mono text-zinc-500">Pandas / NumPy</span>
-            </div>
-            <div class="flex justify-between py-1 border-b border-zinc-900">
-              <span>Machine Learning</span>
-              <span class="text-xs font-mono text-zinc-500">XGBoost / LightGBM</span>
-            </div>
-            <div class="flex justify-between py-1 border-b border-zinc-900">
-              <span>Tuning &amp; Explainability</span>
-              <span class="text-xs font-mono text-zinc-500">Optuna / SHAP</span>
-            </div>
-            <div class="flex justify-between py-1 border-b border-zinc-900">
-              <span>Feature Engineering</span>
-              <span class="text-xs font-mono text-zinc-500">EDA / Outliers</span>
-            </div>
-            <div class="flex justify-between py-1">
-              <span>Data Visualization</span>
-              <span class="text-xs font-mono text-zinc-500">Matplotlib / Streamlit</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Category 2: Applied AI & Vector Search -->
-        <div class="minimal-card rounded-xl p-6 space-y-4">
-          <div class="flex items-center gap-2.5 text-cyan-400 font-semibold text-sm">
-            <i data-lucide="sparkles" class="w-4 h-4"></i>
-            <span>Applied AI &amp; Vector Search</span>
-          </div>
-          <div class="space-y-2 text-sm text-zinc-300">
-            <div class="flex justify-between py-1 border-b border-zinc-900">
-              <span>Vector Databases</span>
-              <span class="text-xs font-mono text-zinc-500">Qdrant / HNSW</span>
-            </div>
-            <div class="flex justify-between py-1 border-b border-zinc-900">
-              <span>RAG &amp; Transcription</span>
-              <span class="text-xs font-mono text-zinc-500">Ollama / faster-whisper</span>
-            </div>
-            <div class="flex justify-between py-1 border-b border-zinc-900">
-              <span>Agentic Workflows</span>
-              <span class="text-xs font-mono text-zinc-500">LangGraph</span>
-            </div>
-            <div class="flex justify-between py-1 border-b border-zinc-900">
-              <span>Vector Embeddings</span>
-              <span class="text-xs font-mono text-zinc-500">Sentence-Transformers</span>
-            </div>
-            <div class="flex justify-between py-1">
-              <span>LLM Orchestration</span>
-              <span class="text-xs font-mono text-zinc-500">Gemini / Groq / Pydantic</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Category 3: Software & Systems Engineering -->
-        <div class="minimal-card rounded-xl p-6 space-y-4">
-          <div class="flex items-center gap-2.5 text-blue-400 font-semibold text-sm">
-            <i data-lucide="cpu" class="w-4 h-4"></i>
-            <span>Software &amp; Systems</span>
-          </div>
-          <div class="space-y-2 text-sm text-zinc-300">
-            <div class="flex justify-between py-1 border-b border-zinc-900">
-              <span>C / C++ (C++17)</span>
-              <span class="text-xs font-mono text-zinc-500">Low-latency</span>
-            </div>
-            <div class="flex justify-between py-1 border-b border-zinc-900">
-              <span>Networking &amp; DPI</span>
-              <span class="text-xs font-mono text-zinc-500">PCAP / TLS SNI</span>
-            </div>
-            <div class="flex justify-between py-1 border-b border-zinc-900">
-              <span>Backends &amp; APIs</span>
-              <span class="text-xs font-mono text-zinc-500">Fastify / FastAPI</span>
-            </div>
-            <div class="flex justify-between py-1 border-b border-zinc-900">
-              <span>Databases</span>
-              <span class="text-xs font-mono text-zinc-500">PostgreSQL / Redis</span>
-            </div>
-            <div class="flex justify-between py-1">
-              <span>Sandboxing &amp; DevOps</span>
-              <span class="text-xs font-mono text-zinc-500">gVisor / Docker</span>
-            </div>
-          </div>
-        </div>
-
+    <section id="skills" class="section">
+      <div class="section-heading"><div><h2>Technical skills</h2><p>Technologies used across my projects.</p></div></div>
+      <div class="skills-grid">
+        <article class="skill-card"><h3>Programming</h3><ul><li>Python</li><li>C++17</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li></ul></article>
+        <article class="skill-card"><h3>Data science &amp; ML</h3><ul><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>XGBoost</li><li>LightGBM</li><li>Optuna</li><li>SHAP</li><li>Matplotlib</li><li>Seaborn</li></ul></article>
+        <article class="skill-card"><h3>Applied AI</h3><ul><li>LangGraph</li><li>RAG</li><li>Qdrant</li><li>HNSW</li><li>Ollama</li><li>Gemini</li><li>Groq</li><li>Sentence-Transformers</li></ul></article>
+        <article class="skill-card"><h3>Full-stack &amp; databases</h3><ul><li>FastAPI</li><li>Fastify</li><li>React</li><li>Streamlit</li><li>PostgreSQL</li><li>Redis</li><li>SQLite</li><li>Prisma</li></ul></article>
+        <article class="skill-card"><h3>Systems &amp; engineering</h3><ul><li>CMake</li><li>Docker</li><li>Linux</li><li>TCP/IP</li><li>PCAP</li><li>Git</li><li>GitHub Actions</li><li>pytest</li><li>Ruff</li></ul></article>
       </div>
     </section>
 
-    <!-- SECTION: EXPERIENCE & EDUCATION -->
-    <section id="experience" class="space-y-8 scroll-mt-20">
-      <div class="border-b border-zinc-900 pb-5">
-        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">Experience &amp; Education</h2>
-        <p class="text-sm text-zinc-400 mt-1">Verified internship, academic background, and technical certifications</p>
+    <section id="experience" class="section">
+      <div class="section-heading"><div><h2>Experience &amp; education</h2></div></div>
+      <div class="timeline">
+        <article class="experience-card"><div class="experience-date">Jun – Aug 2025</div><div><h3>Data Science Intern</h3><p class="organization">E&amp;ICT Academy, IIT Kanpur</p><p>Python for Data Science training, including hands-on data analysis, feature engineering and statistical modeling. Built the Quiz Management System during the training.</p><a class="text-link" href="https://verify.eicta.digitalcredentials.in/27f8f861-40b3-4bb9-ac1c-cf3dee9c7f01" target="_blank" rel="noopener noreferrer">Verify digital credential ↗</a></div></article>
+        <article class="experience-card"><div class="experience-date">2023 – 2027</div><div><h3>B.Tech Computer Science &amp; Engineering</h3><p class="organization">University of Lucknow · AI Specialization</p><p>Coursework in AI, machine learning, data structures, databases, operating systems and computer networks.</p></div></article>
       </div>
-
-      <div class="space-y-4">
-
-        <!-- IIT Kanpur Experience -->
-        <div class="minimal-card rounded-xl p-6 sm:p-7 space-y-3">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-            <div class="flex items-center gap-2">
-              <span class="px-2 py-0.5 rounded text-[10px] font-mono uppercase bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">INTERNSHIP</span>
-              <h3 class="font-bold text-white text-base">Data Science Intern (Python for Data Science)</h3>
-            </div>
-            <span class="text-xs font-mono text-zinc-500">Jun 2025 – Aug 2025</span>
-          </div>
-
-          <div class="text-sm text-zinc-300">IIT Kanpur — E&amp;ICT Academy &bull; Kanpur, UP</div>
-
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Completed 200+ hours of intensive hands-on training in Python programming, feature engineering, and statistical modeling. Performed exploratory data analysis (EDA) with Pandas and NumPy on real-world datasets.
-          </p>
-
-          <div class="pt-2">
-            <a href="https://verify.eicta.digitalcredentials.in/27f8f861-40b3-4bb9-ac1c-cf3dee9c7f01" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs text-emerald-400 hover:text-emerald-300 font-mono hover:underline">
-              <i data-lucide="badge-check" class="w-4 h-4"></i>
-              <span>Verify Digital Credential</span>
-              <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- University of Lucknow -->
-        <div class="minimal-card rounded-xl p-6 sm:p-7 space-y-3">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-            <div class="flex items-center gap-2">
-              <span class="px-2 py-0.5 rounded text-[10px] font-mono uppercase bg-blue-500/10 text-blue-400 border border-blue-500/20">EDUCATION</span>
-              <h3 class="font-bold text-white text-base">B.Tech in Computer Science &amp; Engineering (AI Specialization)</h3>
-            </div>
-            <span class="text-xs font-mono text-zinc-500">2023 – 2027</span>
-          </div>
-
-          <div class="text-sm text-zinc-300">University of Lucknow &bull; Lucknow, UP</div>
-
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            <strong class="text-zinc-200">Key Coursework:</strong> Machine Learning, Artificial Intelligence, Data Structures &amp; Algorithms, Database Management Systems, Operating Systems, Computer Networks.
-          </p>
-        </div>
-
-        <!-- Certifications -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-          <div class="minimal-card rounded-xl p-5 flex items-start gap-3">
-            <i data-lucide="award" class="w-5 h-5 text-zinc-400 mt-0.5"></i>
-            <div>
-              <div class="text-xs font-mono text-zinc-500">May 2026 – Jun 2026</div>
-              <h4 class="text-sm font-semibold text-white">AWS Training &amp; Certification</h4>
-              <p class="text-xs text-zinc-400">Fundamentals of Machine Learning &amp; AI</p>
-            </div>
-          </div>
-
-          <div class="minimal-card rounded-xl p-5 flex items-start gap-3">
-            <i data-lucide="award" class="w-5 h-5 text-zinc-400 mt-0.5"></i>
-            <div>
-              <div class="text-xs font-mono text-zinc-500">Oct 2025 – Dec 2025</div>
-              <h4 class="text-sm font-semibold text-white">Samsung Innovation Campus</h4>
-              <p class="text-xs text-zinc-400">Artificial Intelligence Specialization</p>
-            </div>
-          </div>
-        </div>
-
-      </div>
+      <div class="certificates"><article><h3>AWS Training &amp; Certification</h3><p>Fundamentals of Machine Learning &amp; AI · May – Jun 2026</p></article><article><h3>Samsung Innovation Campus</h3><p>Artificial Intelligence Specialization · Oct – Dec 2025</p></article></div>
     </section>
 
-    <!-- SECTION: CONTACT -->
-    <section id="contact" class="space-y-8 scroll-mt-20">
-      <div class="border-b border-zinc-900 pb-5">
-        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">Get in touch</h2>
-        <p class="text-sm text-zinc-400 mt-1">Available for software engineering and data science roles</p>
-      </div>
-
-      <div class="minimal-card rounded-2xl p-8 sm:p-10 space-y-6">
-        <p class="text-zinc-300 text-base leading-relaxed max-w-xl">
-          Interested in working together or discussing potential opportunities? Feel free to reach out directly.
-        </p>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-          
-          <!-- Copy Email Box -->
-          <div class="p-4 rounded-lg bg-zinc-950 border border-zinc-900 space-y-1.5">
-            <div class="flex items-center justify-between text-xs font-mono text-zinc-500">
-              <span>EMAIL</span>
-              <button id="copy-email-btn" class="text-white hover:text-zinc-300 font-semibold flex items-center gap-1">
-                <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy
-              </button>
-            </div>
-            <a href="mailto:111aryansingh2004@gmail.com" class="block text-sm font-medium text-white hover:underline truncate">
-              111aryansingh2004@gmail.com
-            </a>
-          </div>
-
-          <!-- Phone -->
-          <div class="p-4 rounded-lg bg-zinc-950 border border-zinc-900 space-y-1.5">
-            <span class="text-xs font-mono text-zinc-500">PHONE</span>
-            <a href="tel:+919569684548" class="block text-sm font-medium text-white hover:underline">
-              +91 9569684548
-            </a>
-          </div>
-
-          <!-- LinkedIn -->
-          <a href="https://linkedin.com/in/aryan11singh" target="_blank" rel="noopener noreferrer" class="p-4 rounded-lg bg-zinc-950 border border-zinc-900 hover:border-zinc-700 transition-colors block space-y-1.5">
-            <span class="text-xs font-mono text-zinc-500">LINKEDIN</span>
-            <div class="text-sm font-medium text-white flex items-center justify-between">
-              <span>linkedin.com/in/aryan11singh</span>
-              <i data-lucide="arrow-up-right" class="w-4 h-4 text-zinc-400"></i>
-            </div>
-          </a>
-
-          <!-- GitHub -->
-          <a href="https://github.com/aryan11singh" target="_blank" rel="noopener noreferrer" class="p-4 rounded-lg bg-zinc-950 border border-zinc-900 hover:border-zinc-700 transition-colors block space-y-1.5">
-            <span class="text-xs font-mono text-zinc-500">GITHUB</span>
-            <div class="text-sm font-medium text-white flex items-center justify-between">
-              <span>github.com/aryan11singh</span>
-              <i data-lucide="arrow-up-right" class="w-4 h-4 text-zinc-400"></i>
-            </div>
-          </a>
-
-          <!-- Codolio -->
-          <a href="https://codolio.com/profile/aryansingh1511" target="_blank" rel="noopener noreferrer" class="p-4 rounded-lg bg-zinc-950 border border-zinc-900 hover:border-zinc-700 transition-colors block space-y-1.5 sm:col-span-2">
-            <span class="text-xs font-mono text-zinc-500">CODOLIO (COMPETITIVE PROGRAMMING &amp; DSA)</span>
-            <div class="text-sm font-medium text-white flex items-center justify-between">
-              <span>codolio.com/profile/aryansingh1511</span>
-              <i data-lucide="arrow-up-right" class="w-4 h-4 text-zinc-400"></i>
-            </div>
-          </a>
-
-        </div>
-
-        <div class="pt-2 flex flex-wrap items-center gap-3">
-          <a href="mailto:111aryansingh2004@gmail.com" class="btn-primary px-6 py-2.5 rounded-lg text-sm font-semibold inline-flex items-center gap-2">
-            <i data-lucide="mail" class="w-4 h-4"></i>
-            <span>Send email</span>
-          </a>
-          <a href="./resume.pdf" target="_blank" class="btn-secondary px-6 py-2.5 rounded-lg text-sm font-medium inline-flex items-center gap-2">
-            <i data-lucide="download" class="w-4 h-4 text-zinc-400"></i>
-            <span>Download Resume</span>
-          </a>
-        </div>
+    <section id="contact" class="section contact-section">
+      <div class="contact-intro"><h2>Let's connect.</h2><p>Interested in discussing projects, internships or engineering opportunities? Get in touch.</p><a class="button button-primary" href="mailto:111aryansingh2004@gmail.com">Send email ↗</a></div>
+      <div class="contact-list">
+        <div class="contact-row"><div><span>Email</span><a id="email-address" href="mailto:111aryansingh2004@gmail.com">111aryansingh2004@gmail.com</a></div><button class="button button-outline" id="copy-email-btn" type="button">Copy</button></div>
+        <a class="contact-row" href="tel:+919569684548"><div><span>Phone</span><strong>+91 9569684548</strong></div><span aria-hidden="true">↗</span></a>
+        <a class="contact-row" href="https://linkedin.com/in/aryan11singh" target="_blank" rel="noopener noreferrer"><div><span>LinkedIn</span><strong>linkedin.com/in/aryan11singh</strong></div><span aria-hidden="true">↗</span></a>
+        <a class="contact-row" href="https://github.com/aryan11singh" target="_blank" rel="noopener noreferrer"><div><span>GitHub</span><strong>github.com/aryan11singh</strong></div><span aria-hidden="true">↗</span></a>
+        <a class="contact-row" href="https://codolio.com/profile/aryansingh1511" target="_blank" rel="noopener noreferrer"><div><span>Codolio</span><strong>aryansingh1511</strong></div><span aria-hidden="true">↗</span></a>
+        <a class="contact-row" href="./resume.pdf" download><div><span>Resume</span><strong>Download PDF</strong></div><span aria-hidden="true">↓</span></a>
       </div>
     </section>
-
   </main>
 
-  <!-- FOOTER -->
-  <footer class="border-t border-zinc-900 py-10 text-xs text-zinc-500">
-    <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div>
-        &copy; <span id="current-year"></span> Aryan Singh &bull; Hosted on GitHub Pages
-      </div>
-      <div class="flex items-center gap-4">
-        <a href="#hero" class="hover:text-zinc-300 transition-colors">Back to top &uarr;</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- TOAST NOTIFICATION -->
-  <div id="toast" class="fixed bottom-6 right-6 z-50 flex items-center gap-2.5 px-4 py-2.5 rounded-lg bg-zinc-900 border border-zinc-800 text-white text-xs font-medium shadow-2xl">
-    <i data-lucide="check" class="w-4 h-4 text-emerald-400"></i>
-    <span>Email copied to clipboard</span>
-  </div>
-
-  <script>
-    lucide.createIcons();
-  </script>
-  <script src="app.js"></script>
+  <footer class="site-footer"><div class="container">© <span id="current-year">2026</span> Aryan Singh · GitHub Pages <a href="#top">Back to top ↑</a></div></footer>
+  <p id="toast" class="toast" role="status" aria-live="polite" hidden></p>
 </body>
 </html>
